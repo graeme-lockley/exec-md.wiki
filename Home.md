@@ -1,0 +1,13 @@
+## Structure
+
+* Plugins - all the plugins.  This will be broken down further into a plugin helper and then a product per plugin and then, by default, all these plugins are included.
+* Core contains the marked elements.  This will have a setup and then a configure which includes all of the plugins.  I suspect though that it might be easier to incorporate all of the plugins into the setup.
+* Runtime contains the typed entry into observable include the library.  This piece will need to be generalised so that it can be configured via the library.
+
+## Dependencies
+
+Plugins -> Runtime
+Plugins -> Plugins Helper
+Plugins Helper -> Runtime
+Core -> Runtime
+Core -> Plugins Helper
