@@ -6,8 +6,8 @@
 
 ## Dependencies
 
-Plugins -> Runtime
-Plugins -> Plugins Helper
-Plugins Helper -> Runtime
-Core -> Runtime
-Core -> Plugins Helper
+* Plugins -> Runtime
+* Plugins -> Plugins Helper
+* Plugins Helper -> Runtime
+* Core -> Runtime
+* Core -> Plugins Helper
