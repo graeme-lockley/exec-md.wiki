@@ -7,9 +7,10 @@
 
 ## Dependencies
 
-* Plugins -> Runtime
-* Plugins -> Plugins Helper
-* Plugins -> Parser
-* Plugins Helper -> Runtime
+* *plugins* -> Runtime
+* plugin-common -> Runtime
+* *plugins* -> plugin-common
+* plugin-standard -> *plugins*
+* *plugins* -> Parser
 * Core -> Runtime
-* Core -> Plugins Helper
+* Core -> plugins-common
